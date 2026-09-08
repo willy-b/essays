@@ -1,5 +1,5 @@
 
-### Thoughts on the Interplay of Imagination Ability and Knowledge in Useful Work
+### Thoughts on the Interplay of Imagination and Knowledge in Useful Work
 
 William Bruns, 2025 (posted 2026).
 
